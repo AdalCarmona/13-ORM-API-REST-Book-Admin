@@ -97,7 +97,6 @@ graph TD
 4. Las rutas llaman al modelo `Book`; este usa la instancia de Sequelize
    configurada en `config/connection.js` para consultar la base de datos.
 
-![Diagrama del flujo de ejecución](./src/img/graphTD.png)
 
 ```mermaid
 flowchart LR
